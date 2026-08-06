@@ -1,0 +1,23 @@
+[2026-08-01T09:12:10.847Z] ✅ Server running on port 5000
+[2026-08-01T09:12:20.705Z] ✅ Server running on port 5000
+[2026-08-01T10:04:26.789Z] ✅ Server running on port 5000
+[2026-08-01T10:06:42.260Z] ✅ Server running on port 5000
+[2026-08-01T10:06:44.793Z] ✅ Server running on port 5000
+[2026-08-01T10:07:02.063Z] ✅ Server running on port 5000
+[2026-08-01T10:09:45.207Z] ✅ Server running on port 5000
+[2026-08-01T10:10:15.039Z] ✅ Server running on port 5000
+[2026-08-01T10:15:45.346Z] ✅ Server running on port 5000
+[2026-08-01T10:16:18.304Z] ✅ Server running on port 5000
+[2026-08-01T10:36:28.432Z] ✅ Server running on port 5000
+[2026-08-01T10:39:26.180Z] ✅ Server running on port 5000
+[2026-08-01T10:41:35.648Z] ✅ Server running on port 5000
+[2026-08-01T10:44:10.307Z] ✅ Server running on port 5050
+[2026-08-01T10:44:18.067Z] 📥 OPTIONS /api/login
+[2026-08-01T10:44:18.089Z] 📥 POST /api/login
+[2026-08-01T10:48:19.363Z] 📥 GET /
+[2026-08-01T10:48:19.524Z] 📥 GET /favicon.ico
+[2026-08-01T10:51:59.909Z] 📥 OPTIONS /api/login
+[2026-08-01T10:51:59.925Z] 📥 POST /api/login
+[2026-08-01T10:58:48.881Z] ✅ Server running on port 5000
+[2026-08-01T10:59:35.845Z] ✅ Server running on port 3000
+[2026-08-01T11:00:59.873Z] ✅ Server running on port 3000

@@ -1,0 +1,327 @@
+[2026-08-01T10:44:18.981Z] 🔐 LOGIN ENDPOINT CALLED
+[2026-08-01T10:44:18.982Z] Request body: {"email":"shettysanthosh31@gmail.com","password":"Welcome@123"}
+[2026-08-01T10:44:18.983Z] Login attempt with email: shettysanthosh31@gmail.com
+[2026-08-01T10:44:18.985Z] 📱 Querying database for user: shettysanthosh31@gmail.com
+[2026-08-01T10:44:19.141Z] User found: Yes
+[2026-08-01T10:44:19.143Z] User details: {"id":"6a6daa05aecf321fa1033125","fullName":"santhosh","email":"shettysanthosh31@gmail.com","storedPassword":"Welcome@123","providedPassword":"Welcome@123","passwordMatch":true,"roleId":{"_id":"6a6da684e1ce0fb055c783fa","role":"sale manager","__v":0,"createdAt":"2026-08-01T07:55:48.531Z","updatedAt":"2026-08-01T07:55:48.531Z"}}
+[2026-08-01T10:44:19.145Z] ✅ Password matched, generating token
+[2026-08-01T10:44:19.169Z] ✅ Token generated: eyJhbGciOiJIUzI1NiIs...
+[2026-08-01T10:51:59.950Z] 🔐 LOGIN ENDPOINT CALLED
+[2026-08-01T10:51:59.951Z] Request body: {"email":"shettysanthosh31@gmail.com","password":"Welcome@123"}
+[2026-08-01T10:51:59.953Z] Login attempt with email: shettysanthosh31@gmail.com
+[2026-08-01T10:51:59.958Z] 📱 Querying database for user: shettysanthosh31@gmail.com
+[2026-08-01T10:52:00.032Z] User found: Yes
+[2026-08-01T10:52:00.033Z] User details: {"id":"6a6daa05aecf321fa1033125","fullName":"santhosh","email":"shettysanthosh31@gmail.com","storedPassword":"Welcome@123","providedPassword":"Welcome@123","passwordMatch":true,"roleId":{"_id":"6a6da684e1ce0fb055c783fa","role":"sale manager","__v":0,"createdAt":"2026-08-01T07:55:48.531Z","updatedAt":"2026-08-01T07:55:48.531Z"}}
+[2026-08-01T10:52:00.033Z] ✅ Password matched, generating token
+[2026-08-01T10:52:00.038Z] ✅ Token generated: eyJhbGciOiJIUzI1NiIs...
+[2026-08-01T11:03:09.065Z] 🔐 LOGIN ENDPOINT CALLED
+[2026-08-01T11:03:09.065Z] Request body: {"email":"shettysanthosh31@gmail.com","password":"Welcome@123"}
+[2026-08-01T11:03:09.065Z] Login attempt with email: shettysanthosh31@gmail.com
+[2026-08-01T11:03:09.066Z] 📱 Querying database for user: shettysanthosh31@gmail.com
+[2026-08-01T11:03:09.256Z] User found: Yes
+[2026-08-01T11:03:09.259Z] User details: {"id":"6a6daa05aecf321fa1033125","fullName":"santhosh","email":"shettysanthosh31@gmail.com","storedPassword":"Welcome@123","providedPassword":"Welcome@123","passwordMatch":true,"roleId":{"_id":"6a6da684e1ce0fb055c783fa","role":"sale manager","__v":0,"createdAt":"2026-08-01T07:55:48.531Z","updatedAt":"2026-08-01T07:55:48.531Z"}}
+[2026-08-01T11:03:09.260Z] ✅ Password matched, generating token
+[2026-08-01T11:03:09.269Z] ✅ Token generated: eyJhbGciOiJIUzI1NiIs...
+[2026-08-01T11:05:27.965Z] 🔐 LOGIN ENDPOINT CALLED
+[2026-08-01T11:05:27.966Z] Request body: {"email":"shettysanthosh31@gmail.com","password":"Welcome@123"}
+[2026-08-01T11:05:27.966Z] Login attempt with email: shettysanthosh31@gmail.com
+[2026-08-01T11:05:27.967Z] 📱 Querying database for user: shettysanthosh31@gmail.com
+[2026-08-01T11:05:28.044Z] User found: Yes
+[2026-08-01T11:05:28.046Z] User details: {"id":"6a6daa05aecf321fa1033125","fullName":"santhosh","email":"shettysanthosh31@gmail.com","storedPassword":"Welcome@123","providedPassword":"Welcome@123","passwordMatch":true,"roleId":{"_id":"6a6da684e1ce0fb055c783fa","role":"sale manager","__v":0,"createdAt":"2026-08-01T07:55:48.531Z","updatedAt":"2026-08-01T07:55:48.531Z"}}
+[2026-08-01T11:05:28.047Z] ✅ Password matched, generating token
+[2026-08-01T11:05:28.053Z] ✅ Token generated: eyJhbGciOiJIUzI1NiIs...
+[2026-08-01T11:08:18.571Z] 🔐 LOGIN ENDPOINT CALLED
+[2026-08-01T11:08:18.574Z] Request body: {"email":"user10@gmail.com","password":"Welcome@123"}
+[2026-08-01T11:08:18.576Z] Login attempt with email: user10@gmail.com
+[2026-08-01T11:08:18.584Z] 📱 Querying database for user: user10@gmail.com
+[2026-08-01T11:08:18.680Z] User found: Yes
+[2026-08-01T11:08:18.682Z] User details: {"id":"6a6daa05aecf321fa1033126","fullName":"rahul","email":"user10@gmail.com","storedPassword":"Welcome@123","providedPassword":"Welcome@123","passwordMatch":true,"roleId":{"_id":"6a6da684e1ce0fb055c783fb","role":"sale associate","__v":0,"createdAt":"2026-08-01T07:55:48.682Z","updatedAt":"2026-08-01T07:55:48.682Z"}}
+[2026-08-01T11:08:18.707Z] ✅ Password matched, generating token
+[2026-08-01T11:08:18.720Z] ✅ Token generated: eyJhbGciOiJIUzI1NiIs...
+[2026-08-01T11:08:33.909Z] 🔐 LOGIN ENDPOINT CALLED
+[2026-08-01T11:08:33.909Z] Request body: {"email":"demouser@gmail.com","password":"Welcome@123"}
+[2026-08-01T11:08:33.911Z] Login attempt with email: demouser@gmail.com
+[2026-08-01T11:08:33.913Z] 📱 Querying database for user: demouser@gmail.com
+[2026-08-01T11:08:34.017Z] User found: Yes
+[2026-08-01T11:08:34.020Z] User details: {"id":"6a6daa05aecf321fa1033127","fullName":"priya","email":"demouser@gmail.com","storedPassword":"Welcome@123","providedPassword":"Welcome@123","passwordMatch":true,"roleId":{"_id":"6a6da684e1ce0fb055c783fb","role":"sale associate","__v":0,"createdAt":"2026-08-01T07:55:48.682Z","updatedAt":"2026-08-01T07:55:48.682Z"}}
+[2026-08-01T11:08:34.023Z] ✅ Password matched, generating token
+[2026-08-01T11:08:34.027Z] ✅ Token generated: eyJhbGciOiJIUzI1NiIs...
+[2026-08-01T11:36:19.257Z] 🔐 LOGIN ENDPOINT CALLED
+[2026-08-01T11:36:19.330Z] Request body: {"email":"shettysanthosh31@gmail.com","password":"Welcome@123"}
+[2026-08-01T11:36:19.331Z] Login attempt with email: shettysanthosh31@gmail.com
+[2026-08-01T11:36:19.333Z] 📱 Querying database for user: shettysanthosh31@gmail.com
+[2026-08-01T11:36:19.426Z] User found: Yes
+[2026-08-01T11:36:19.429Z] User details: {"id":"6a6daa05aecf321fa1033125","fullName":"santhosh","email":"shettysanthosh31@gmail.com","storedPassword":"Welcome@123","providedPassword":"Welcome@123","passwordMatch":true,"roleId":{"_id":"6a6da684e1ce0fb055c783fa","role":"sale manager","__v":0,"createdAt":"2026-08-01T07:55:48.531Z","updatedAt":"2026-08-01T07:55:48.531Z"}}
+[2026-08-01T11:36:19.429Z] ✅ Password matched, generating token
+[2026-08-01T11:36:19.436Z] ✅ Token generated: eyJhbGciOiJIUzI1NiIs...
+[2026-08-01T11:36:29.991Z] 🔐 LOGIN ENDPOINT CALLED
+[2026-08-01T11:36:29.992Z] Request body: {"email":"user10@gmail.com","password":"Welcome@123"}
+[2026-08-01T11:36:29.997Z] Login attempt with email: user10@gmail.com
+[2026-08-01T11:36:29.998Z] 📱 Querying database for user: user10@gmail.com
+[2026-08-01T11:36:30.072Z] User found: Yes
+[2026-08-01T11:36:30.073Z] User details: {"id":"6a6daa05aecf321fa1033126","fullName":"rahul","email":"user10@gmail.com","storedPassword":"Welcome@123","providedPassword":"Welcome@123","passwordMatch":true,"roleId":{"_id":"6a6da684e1ce0fb055c783fb","role":"sale associate","__v":0,"createdAt":"2026-08-01T07:55:48.682Z","updatedAt":"2026-08-01T07:55:48.682Z"}}
+[2026-08-01T11:36:30.074Z] ✅ Password matched, generating token
+[2026-08-01T11:36:30.077Z] ✅ Token generated: eyJhbGciOiJIUzI1NiIs...
+[2026-08-01T11:36:42.686Z] 🔐 LOGIN ENDPOINT CALLED
+[2026-08-01T11:36:42.687Z] Request body: {"email":"demouser@gmail.com","password":"Welcome@123"}
+[2026-08-01T11:36:42.691Z] Login attempt with email: demouser@gmail.com
+[2026-08-01T11:36:42.692Z] 📱 Querying database for user: demouser@gmail.com
+[2026-08-01T11:36:42.759Z] User found: Yes
+[2026-08-01T11:36:42.760Z] User details: {"id":"6a6daa05aecf321fa1033127","fullName":"priya","email":"demouser@gmail.com","storedPassword":"Welcome@123","providedPassword":"Welcome@123","passwordMatch":true,"roleId":{"_id":"6a6da684e1ce0fb055c783fb","role":"sale associate","__v":0,"createdAt":"2026-08-01T07:55:48.682Z","updatedAt":"2026-08-01T07:55:48.682Z"}}
+[2026-08-01T11:36:42.762Z] ✅ Password matched, generating token
+[2026-08-01T11:36:42.767Z] ✅ Token generated: eyJhbGciOiJIUzI1NiIs...
+[2026-08-01T11:45:20.359Z] 🔐 LOGIN ENDPOINT CALLED
+[2026-08-01T11:45:20.359Z] Request body: {"email":"shettysanthosh31@gmail.com","password":"Welcome@123"}
+[2026-08-01T11:45:20.360Z] Login attempt with email: shettysanthosh31@gmail.com
+[2026-08-01T11:45:20.362Z] 📱 Querying database for user: shettysanthosh31@gmail.com
+[2026-08-01T11:45:20.442Z] User found: Yes
+[2026-08-01T11:45:20.443Z] User details: {"id":"6a6daa05aecf321fa1033125","fullName":"santhosh","email":"shettysanthosh31@gmail.com","storedPassword":"Welcome@123","providedPassword":"Welcome@123","passwordMatch":true,"roleId":{"_id":"6a6da684e1ce0fb055c783fa","role":"sale manager","__v":0,"createdAt":"2026-08-01T07:55:48.531Z","updatedAt":"2026-08-01T07:55:48.531Z"}}
+[2026-08-01T11:45:20.443Z] ✅ Password matched, generating token
+[2026-08-01T11:45:20.446Z] ✅ Token generated: eyJhbGciOiJIUzI1NiIs...
+[2026-08-01T11:45:51.842Z] 🔐 LOGIN ENDPOINT CALLED
+[2026-08-01T11:45:51.843Z] Request body: {"email":"user10@gmail.com","password":"Welcome@123"}
+[2026-08-01T11:45:51.844Z] Login attempt with email: user10@gmail.com
+[2026-08-01T11:45:51.847Z] 📱 Querying database for user: user10@gmail.com
+[2026-08-01T11:45:51.978Z] User found: Yes
+[2026-08-01T11:45:51.979Z] User details: {"id":"6a6daa05aecf321fa1033126","fullName":"rahul","email":"user10@gmail.com","storedPassword":"Welcome@123","providedPassword":"Welcome@123","passwordMatch":true,"roleId":{"_id":"6a6da684e1ce0fb055c783fb","role":"sale associate","__v":0,"createdAt":"2026-08-01T07:55:48.682Z","updatedAt":"2026-08-01T07:55:48.682Z"}}
+[2026-08-01T11:45:51.980Z] ✅ Password matched, generating token
+[2026-08-01T11:45:51.983Z] ✅ Token generated: eyJhbGciOiJIUzI1NiIs...
+[2026-08-02T08:42:31.725Z] 🔐 LOGIN ENDPOINT CALLED
+[2026-08-02T08:42:31.787Z] Request body: {"email":"shettysanthosh31@gmail.com","password":"Welcome@123"}
+[2026-08-02T08:42:31.790Z] Login attempt with email: shettysanthosh31@gmail.com
+[2026-08-02T08:42:31.793Z] 📱 Querying database for user: shettysanthosh31@gmail.com
+[2026-08-02T08:42:32.012Z] User found: Yes
+[2026-08-02T08:42:32.015Z] User details: {"id":"6a6daa05aecf321fa1033125","fullName":"santhosh","email":"shettysanthosh31@gmail.com","storedPassword":"Welcome@123","providedPassword":"Welcome@123","passwordMatch":true,"roleId":{"_id":"6a6da684e1ce0fb055c783fa","role":"sale manager","__v":0,"createdAt":"2026-08-01T07:55:48.531Z","updatedAt":"2026-08-01T07:55:48.531Z"}}
+[2026-08-02T08:42:32.016Z] ✅ Password matched, generating token
+[2026-08-02T08:42:32.184Z] ✅ Token generated: eyJhbGciOiJIUzI1NiIs...
+[2026-08-02T08:43:11.531Z] 🔐 LOGIN ENDPOINT CALLED
+[2026-08-02T08:43:11.532Z] Request body: {"email":"user10@gmail.com","password":"Welcome@1233"}
+[2026-08-02T08:43:11.535Z] Login attempt with email: user10@gmail.com
+[2026-08-02T08:43:11.537Z] 📱 Querying database for user: user10@gmail.com
+[2026-08-02T08:43:11.734Z] User found: Yes
+[2026-08-02T08:43:11.735Z] User details: {"id":"6a6daa05aecf321fa1033126","fullName":"rahul","email":"user10@gmail.com","storedPassword":"Welcome@123","providedPassword":"Welcome@1233","passwordMatch":false,"roleId":{"_id":"6a6da684e1ce0fb055c783fb","role":"sale associate","__v":0,"createdAt":"2026-08-01T07:55:48.682Z","updatedAt":"2026-08-01T07:55:48.682Z"}}
+[2026-08-02T08:43:11.740Z] ❌ Password mismatch
+[2026-08-02T08:43:40.222Z] 🔐 LOGIN ENDPOINT CALLED
+[2026-08-02T08:43:40.223Z] Request body: {"email":"user10@gmail.com","password":"Welcome@123"}
+[2026-08-02T08:43:40.225Z] Login attempt with email: user10@gmail.com
+[2026-08-02T08:43:40.226Z] 📱 Querying database for user: user10@gmail.com
+[2026-08-02T08:43:40.423Z] User found: Yes
+[2026-08-02T08:43:40.425Z] User details: {"id":"6a6daa05aecf321fa1033126","fullName":"rahul","email":"user10@gmail.com","storedPassword":"Welcome@123","providedPassword":"Welcome@123","passwordMatch":true,"roleId":{"_id":"6a6da684e1ce0fb055c783fb","role":"sale associate","__v":0,"createdAt":"2026-08-01T07:55:48.682Z","updatedAt":"2026-08-01T07:55:48.682Z"}}
+[2026-08-02T08:43:40.426Z] ✅ Password matched, generating token
+[2026-08-02T08:43:40.430Z] ✅ Token generated: eyJhbGciOiJIUzI1NiIs...
+[2026-08-02T08:43:55.592Z] 🔐 LOGIN ENDPOINT CALLED
+[2026-08-02T08:43:55.593Z] Request body: {"email":"demouser@gmail.com","password":"Welcome@123"}
+[2026-08-02T08:43:55.597Z] Login attempt with email: demouser@gmail.com
+[2026-08-02T08:43:55.598Z] 📱 Querying database for user: demouser@gmail.com
+[2026-08-02T08:43:55.761Z] User found: Yes
+[2026-08-02T08:43:55.763Z] User details: {"id":"6a6daa05aecf321fa1033127","fullName":"priya","email":"demouser@gmail.com","storedPassword":"Welcome@123","providedPassword":"Welcome@123","passwordMatch":true,"roleId":{"_id":"6a6da684e1ce0fb055c783fb","role":"sale associate","__v":0,"createdAt":"2026-08-01T07:55:48.682Z","updatedAt":"2026-08-01T07:55:48.682Z"}}
+[2026-08-02T08:43:55.767Z] ✅ Password matched, generating token
+[2026-08-02T08:43:55.773Z] ✅ Token generated: eyJhbGciOiJIUzI1NiIs...
+[2026-08-02T15:27:29.897Z] 🔐 LOGIN ENDPOINT CALLED
+[2026-08-02T15:27:29.935Z] Request body: {"email":"shettysanthosh31@gmail.com","password":"Welcome@123"}
+[2026-08-02T15:27:29.936Z] Login attempt with email: shettysanthosh31@gmail.com
+[2026-08-02T15:27:29.938Z] 📱 Querying database for user: shettysanthosh31@gmail.com
+[2026-08-02T15:27:30.147Z] User found: Yes
+[2026-08-02T15:27:30.150Z] User details: {"id":"6a6daa05aecf321fa1033125","fullName":"santhosh","email":"shettysanthosh31@gmail.com","storedPassword":"Welcome@123","providedPassword":"Welcome@123","passwordMatch":true,"roleId":{"_id":"6a6da684e1ce0fb055c783fa","role":"sale manager","__v":0,"createdAt":"2026-08-01T07:55:48.531Z","updatedAt":"2026-08-01T07:55:48.531Z"}}
+[2026-08-02T15:27:30.151Z] ✅ Password matched, generating token
+[2026-08-02T15:27:30.212Z] ✅ Token generated: eyJhbGciOiJIUzI1NiIs...
+[2026-08-02T15:27:30.565Z] 🔐 LOGIN ENDPOINT CALLED
+[2026-08-02T15:27:30.567Z] Request body: {"email":"user10@gmail.com","password":"Welcome@123"}
+[2026-08-02T15:27:30.572Z] Login attempt with email: user10@gmail.com
+[2026-08-02T15:27:30.573Z] 📱 Querying database for user: user10@gmail.com
+[2026-08-02T15:27:30.720Z] User found: Yes
+[2026-08-02T15:27:30.722Z] User details: {"id":"6a6daa05aecf321fa1033126","fullName":"rahul","email":"user10@gmail.com","storedPassword":"Welcome@123","providedPassword":"Welcome@123","passwordMatch":true,"roleId":{"_id":"6a6da684e1ce0fb055c783fb","role":"sale associate","__v":0,"createdAt":"2026-08-01T07:55:48.682Z","updatedAt":"2026-08-01T07:55:48.682Z"}}
+[2026-08-02T15:27:30.723Z] ✅ Password matched, generating token
+[2026-08-02T15:27:30.729Z] ✅ Token generated: eyJhbGciOiJIUzI1NiIs...
+[2026-08-02T15:27:31.053Z] 🔐 LOGIN ENDPOINT CALLED
+[2026-08-02T15:27:31.054Z] Request body: {"email":"demouser@gmail.com","password":"Welcome@123"}
+[2026-08-02T15:27:31.062Z] Login attempt with email: demouser@gmail.com
+[2026-08-02T15:27:31.063Z] 📱 Querying database for user: demouser@gmail.com
+[2026-08-02T15:27:31.229Z] User found: Yes
+[2026-08-02T15:27:31.231Z] User details: {"id":"6a6daa05aecf321fa1033127","fullName":"priya","email":"demouser@gmail.com","storedPassword":"Welcome@123","providedPassword":"Welcome@123","passwordMatch":true,"roleId":{"_id":"6a6da684e1ce0fb055c783fb","role":"sale associate","__v":0,"createdAt":"2026-08-01T07:55:48.682Z","updatedAt":"2026-08-01T07:55:48.682Z"}}
+[2026-08-02T15:27:31.241Z] ✅ Password matched, generating token
+[2026-08-02T15:27:31.249Z] ✅ Token generated: eyJhbGciOiJIUzI1NiIs...
+[2026-08-02T15:28:10.856Z] 🔐 LOGIN ENDPOINT CALLED
+[2026-08-02T15:28:10.856Z] Request body: {"email":"shettysanthosh31@gmail.com","password":"Welcome@123"}
+[2026-08-02T15:28:10.860Z] Login attempt with email: shettysanthosh31@gmail.com
+[2026-08-02T15:28:10.862Z] 📱 Querying database for user: shettysanthosh31@gmail.com
+[2026-08-02T15:28:11.054Z] User found: Yes
+[2026-08-02T15:28:11.056Z] User details: {"id":"6a6daa05aecf321fa1033125","fullName":"santhosh","email":"shettysanthosh31@gmail.com","storedPassword":"Welcome@123","providedPassword":"Welcome@123","passwordMatch":true,"roleId":{"_id":"6a6da684e1ce0fb055c783fa","role":"sale manager","__v":0,"createdAt":"2026-08-01T07:55:48.531Z","updatedAt":"2026-08-01T07:55:48.531Z"}}
+[2026-08-02T15:28:11.060Z] ✅ Password matched, generating token
+[2026-08-02T15:28:11.070Z] ✅ Token generated: eyJhbGciOiJIUzI1NiIs...
+[2026-08-02T15:28:31.094Z] 🔐 LOGIN ENDPOINT CALLED
+[2026-08-02T15:28:31.096Z] Request body: {"email":"user10@gmail.com","password":"Welcome@123"}
+[2026-08-02T15:28:31.099Z] Login attempt with email: user10@gmail.com
+[2026-08-02T15:28:31.104Z] 📱 Querying database for user: user10@gmail.com
+[2026-08-02T15:28:31.626Z] User found: Yes
+[2026-08-02T15:28:31.627Z] User details: {"id":"6a6daa05aecf321fa1033126","fullName":"rahul","email":"user10@gmail.com","storedPassword":"Welcome@123","providedPassword":"Welcome@123","passwordMatch":true,"roleId":{"_id":"6a6da684e1ce0fb055c783fb","role":"sale associate","__v":0,"createdAt":"2026-08-01T07:55:48.682Z","updatedAt":"2026-08-01T07:55:48.682Z"}}
+[2026-08-02T15:28:31.630Z] ✅ Password matched, generating token
+[2026-08-02T15:28:31.636Z] ✅ Token generated: eyJhbGciOiJIUzI1NiIs...
+[2026-08-02T15:28:45.310Z] 🔐 LOGIN ENDPOINT CALLED
+[2026-08-02T15:28:45.312Z] Request body: {"email":"demouser@gmail.com","password":"Welcome@123"}
+[2026-08-02T15:28:45.324Z] Login attempt with email: demouser@gmail.com
+[2026-08-02T15:28:45.325Z] 📱 Querying database for user: demouser@gmail.com
+[2026-08-02T15:28:45.493Z] User found: Yes
+[2026-08-02T15:28:45.495Z] User details: {"id":"6a6daa05aecf321fa1033127","fullName":"priya","email":"demouser@gmail.com","storedPassword":"Welcome@123","providedPassword":"Welcome@123","passwordMatch":true,"roleId":{"_id":"6a6da684e1ce0fb055c783fb","role":"sale associate","__v":0,"createdAt":"2026-08-01T07:55:48.682Z","updatedAt":"2026-08-01T07:55:48.682Z"}}
+[2026-08-02T15:28:45.498Z] ✅ Password matched, generating token
+[2026-08-02T15:28:45.504Z] ✅ Token generated: eyJhbGciOiJIUzI1NiIs...
+[2026-08-02T15:33:42.678Z] 🔐 LOGIN ENDPOINT CALLED
+[2026-08-02T15:33:42.679Z] Request body: {"email":"shettysanthosh31@gmail.com","password":"Welcome@123"}
+[2026-08-02T15:33:42.680Z] Login attempt with email: shettysanthosh31@gmail.com
+[2026-08-02T15:33:42.681Z] 📱 Querying database for user: shettysanthosh31@gmail.com
+[2026-08-02T15:33:42.918Z] User found: Yes
+[2026-08-02T15:33:42.921Z] User details: {"id":"6a6daa05aecf321fa1033125","fullName":"santhosh","email":"shettysanthosh31@gmail.com","storedPassword":"Welcome@123","providedPassword":"Welcome@123","passwordMatch":true,"roleId":{"_id":"6a6da684e1ce0fb055c783fa","role":"sale manager","__v":0,"createdAt":"2026-08-01T07:55:48.531Z","updatedAt":"2026-08-01T07:55:48.531Z"}}
+[2026-08-02T15:33:42.923Z] ✅ Password matched, generating token
+[2026-08-02T15:33:42.934Z] ✅ Token generated: eyJhbGciOiJIUzI1NiIs...
+[2026-08-02T15:38:33.751Z] 🔐 LOGIN ENDPOINT CALLED
+[2026-08-02T15:38:33.752Z] Request body: {"email":"shettysanthosh31@gmail.com","password":"Welcome@123"}
+[2026-08-02T15:38:33.752Z] Login attempt with email: shettysanthosh31@gmail.com
+[2026-08-02T15:38:33.753Z] 📱 Querying database for user: shettysanthosh31@gmail.com
+[2026-08-02T15:38:35.384Z] User found: Yes
+[2026-08-02T15:38:35.390Z] User details: {"id":"6a6daa05aecf321fa1033125","fullName":"santhosh","email":"shettysanthosh31@gmail.com","storedPassword":"Welcome@123","providedPassword":"Welcome@123","passwordMatch":true,"roleId":{"_id":"6a6da684e1ce0fb055c783fa","role":"sale manager","__v":0,"createdAt":"2026-08-01T07:55:48.531Z","updatedAt":"2026-08-01T07:55:48.531Z"}}
+[2026-08-02T15:38:35.392Z] ✅ Password matched, generating token
+[2026-08-02T15:38:35.403Z] ✅ Token generated: eyJhbGciOiJIUzI1NiIs...
+[2026-08-02T15:42:06.374Z] 🔐 LOGIN ENDPOINT CALLED
+[2026-08-02T15:42:06.375Z] Request body: {"email":"shettysanthosh31@gmail.com","password":"Welcome@123"}
+[2026-08-02T15:42:06.379Z] Login attempt with email: shettysanthosh31@gmail.com
+[2026-08-02T15:42:06.387Z] 📱 Querying database for user: shettysanthosh31@gmail.com
+[2026-08-02T15:42:06.540Z] User found: Yes
+[2026-08-02T15:42:06.542Z] User details: {"id":"6a6daa05aecf321fa1033125","fullName":"santhosh","email":"shettysanthosh31@gmail.com","storedPassword":"Welcome@123","providedPassword":"Welcome@123","passwordMatch":true,"roleId":{"_id":"6a6da684e1ce0fb055c783fa","role":"sale manager","__v":0,"createdAt":"2026-08-01T07:55:48.531Z","updatedAt":"2026-08-01T07:55:48.531Z"}}
+[2026-08-02T15:42:06.547Z] ✅ Password matched, generating token
+[2026-08-02T15:42:06.564Z] ✅ Token generated: eyJhbGciOiJIUzI1NiIs...
+[2026-08-02T15:42:30.718Z] 🔐 LOGIN ENDPOINT CALLED
+[2026-08-02T15:42:30.722Z] Request body: {"email":"user10@gmail.com","password":"Welcome@123"}
+[2026-08-02T15:42:30.726Z] Login attempt with email: user10@gmail.com
+[2026-08-02T15:42:30.735Z] 📱 Querying database for user: user10@gmail.com
+[2026-08-02T15:42:30.935Z] User found: Yes
+[2026-08-02T15:42:30.937Z] User details: {"id":"6a6daa05aecf321fa1033126","fullName":"rahul","email":"user10@gmail.com","storedPassword":"Welcome@123","providedPassword":"Welcome@123","passwordMatch":true,"roleId":{"_id":"6a6da684e1ce0fb055c783fb","role":"sale associate","__v":0,"createdAt":"2026-08-01T07:55:48.682Z","updatedAt":"2026-08-01T07:55:48.682Z"}}
+[2026-08-02T15:42:30.941Z] ✅ Password matched, generating token
+[2026-08-02T15:42:30.951Z] ✅ Token generated: eyJhbGciOiJIUzI1NiIs...
+[2026-08-02T15:55:29.965Z] 🔐 LOGIN ENDPOINT CALLED
+[2026-08-02T15:55:29.966Z] Request body: {"email":"shettysanthosh31@gmail.com","password":"Welcome@123"}
+[2026-08-02T15:55:29.966Z] Login attempt with email: shettysanthosh31@gmail.com
+[2026-08-02T15:55:29.968Z] 📱 Querying database for user: shettysanthosh31@gmail.com
+[2026-08-02T15:55:30.098Z] User found: Yes
+[2026-08-02T15:55:30.100Z] User details: {"id":"6a6daa05aecf321fa1033125","fullName":"santhosh","email":"shettysanthosh31@gmail.com","storedPassword":"Welcome@123","providedPassword":"Welcome@123","passwordMatch":true,"roleId":{"_id":"6a6da684e1ce0fb055c783fa","role":"sale manager","__v":0,"createdAt":"2026-08-01T07:55:48.531Z","updatedAt":"2026-08-01T07:55:48.531Z"}}
+[2026-08-02T15:55:30.104Z] ✅ Password matched, generating token
+[2026-08-02T15:55:30.117Z] ✅ Token generated: eyJhbGciOiJIUzI1NiIs...
+[2026-08-02T15:56:21.094Z] 🔐 LOGIN ENDPOINT CALLED
+[2026-08-02T15:56:21.094Z] Request body: {"email":"user10@gmail.com","password":"Welcome@123"}
+[2026-08-02T15:56:21.096Z] Login attempt with email: user10@gmail.com
+[2026-08-02T15:56:21.097Z] 📱 Querying database for user: user10@gmail.com
+[2026-08-02T15:56:21.217Z] User found: Yes
+[2026-08-02T15:56:21.218Z] User details: {"id":"6a6daa05aecf321fa1033126","fullName":"rahul","email":"user10@gmail.com","storedPassword":"Welcome@123","providedPassword":"Welcome@123","passwordMatch":true,"roleId":{"_id":"6a6da684e1ce0fb055c783fb","role":"sale associate","__v":0,"createdAt":"2026-08-01T07:55:48.682Z","updatedAt":"2026-08-01T07:55:48.682Z"}}
+[2026-08-02T15:56:21.221Z] ✅ Password matched, generating token
+[2026-08-02T15:56:21.224Z] ✅ Token generated: eyJhbGciOiJIUzI1NiIs...
+[2026-08-02T15:57:11.237Z] 🔐 LOGIN ENDPOINT CALLED
+[2026-08-02T15:57:11.241Z] Request body: {"email":"demouser@gmail.com","password":"Welcome@123"}
+[2026-08-02T15:57:11.250Z] Login attempt with email: demouser@gmail.com
+[2026-08-02T15:57:11.253Z] 📱 Querying database for user: demouser@gmail.com
+[2026-08-02T15:57:11.413Z] User found: Yes
+[2026-08-02T15:57:11.415Z] User details: {"id":"6a6daa05aecf321fa1033127","fullName":"priya","email":"demouser@gmail.com","storedPassword":"Welcome@123","providedPassword":"Welcome@123","passwordMatch":true,"roleId":{"_id":"6a6da684e1ce0fb055c783fb","role":"sale associate","__v":0,"createdAt":"2026-08-01T07:55:48.682Z","updatedAt":"2026-08-01T07:55:48.682Z"}}
+[2026-08-02T15:57:11.418Z] ✅ Password matched, generating token
+[2026-08-02T15:57:11.424Z] ✅ Token generated: eyJhbGciOiJIUzI1NiIs...
+[2026-08-02T15:57:29.917Z] 🔐 LOGIN ENDPOINT CALLED
+[2026-08-02T15:57:29.919Z] Request body: {"email":"user10@gmail.com","password":"Welcome@123"}
+[2026-08-02T15:57:29.925Z] Login attempt with email: user10@gmail.com
+[2026-08-02T15:57:29.934Z] 📱 Querying database for user: user10@gmail.com
+[2026-08-02T15:57:30.046Z] User found: Yes
+[2026-08-02T15:57:30.047Z] User details: {"id":"6a6daa05aecf321fa1033126","fullName":"rahul","email":"user10@gmail.com","storedPassword":"Welcome@123","providedPassword":"Welcome@123","passwordMatch":true,"roleId":{"_id":"6a6da684e1ce0fb055c783fb","role":"sale associate","__v":0,"createdAt":"2026-08-01T07:55:48.682Z","updatedAt":"2026-08-01T07:55:48.682Z"}}
+[2026-08-02T15:57:30.048Z] ✅ Password matched, generating token
+[2026-08-02T15:57:30.051Z] ✅ Token generated: eyJhbGciOiJIUzI1NiIs...
+[2026-08-02T15:57:49.943Z] 🔐 LOGIN ENDPOINT CALLED
+[2026-08-02T15:57:49.944Z] Request body: {"email":"shettysanthosh31@gmail.com","password":"Welcome@123"}
+[2026-08-02T15:57:49.948Z] Login attempt with email: shettysanthosh31@gmail.com
+[2026-08-02T15:57:49.949Z] 📱 Querying database for user: shettysanthosh31@gmail.com
+[2026-08-02T15:57:50.112Z] User found: Yes
+[2026-08-02T15:57:50.113Z] User details: {"id":"6a6daa05aecf321fa1033125","fullName":"santhosh","email":"shettysanthosh31@gmail.com","storedPassword":"Welcome@123","providedPassword":"Welcome@123","passwordMatch":true,"roleId":{"_id":"6a6da684e1ce0fb055c783fa","role":"sale manager","__v":0,"createdAt":"2026-08-01T07:55:48.531Z","updatedAt":"2026-08-01T07:55:48.531Z"}}
+[2026-08-02T15:57:50.117Z] ✅ Password matched, generating token
+[2026-08-02T15:57:50.122Z] ✅ Token generated: eyJhbGciOiJIUzI1NiIs...
+[2026-08-03T06:30:17.617Z] 🔐 LOGIN ENDPOINT CALLED
+[2026-08-03T06:30:17.658Z] Request body: {"email":"shettysanthosh31@gmail.com","password":"Welcome@123"}
+[2026-08-03T06:30:17.660Z] Login attempt with email: shettysanthosh31@gmail.com
+[2026-08-03T06:30:17.662Z] 📱 Querying database for user: shettysanthosh31@gmail.com
+[2026-08-03T06:30:17.861Z] User found: Yes
+[2026-08-03T06:30:17.868Z] User details: {"id":"6a6daa05aecf321fa1033125","fullName":"santhosh","email":"shettysanthosh31@gmail.com","storedPassword":"Welcome@123","providedPassword":"Welcome@123","passwordMatch":true,"roleId":{"_id":"6a6da684e1ce0fb055c783fa","role":"sale manager","__v":0,"createdAt":"2026-08-01T07:55:48.531Z","updatedAt":"2026-08-01T07:55:48.531Z"}}
+[2026-08-03T06:30:17.874Z] ✅ Password matched, generating token
+[2026-08-03T06:30:17.905Z] ✅ Token generated: eyJhbGciOiJIUzI1NiIs...
+[2026-08-03T07:40:25.065Z] 🔐 LOGIN ENDPOINT CALLED
+[2026-08-03T07:40:25.096Z] Request body: {"email":"shettysanthosh31@gmail.com","password":"Welcome@123"}
+[2026-08-03T07:40:25.097Z] Login attempt with email: shettysanthosh31@gmail.com
+[2026-08-03T07:40:25.101Z] 📱 Querying database for user: shettysanthosh31@gmail.com
+[2026-08-03T07:40:25.201Z] User found: Yes
+[2026-08-03T07:40:25.203Z] User details: {"id":"6a6daa05aecf321fa1033125","fullName":"santhosh","email":"shettysanthosh31@gmail.com","storedPassword":"Welcome@123","providedPassword":"Welcome@123","passwordMatch":true,"roleId":{"_id":"6a6da684e1ce0fb055c783fa","role":"sale manager","__v":0,"createdAt":"2026-08-01T07:55:48.531Z","updatedAt":"2026-08-01T07:55:48.531Z"}}
+[2026-08-03T07:40:25.209Z] ✅ Password matched, generating token
+[2026-08-03T07:40:25.952Z] ✅ Token generated: eyJhbGciOiJIUzI1NiIs...
+[2026-08-03T07:41:53.475Z] 🔐 LOGIN ENDPOINT CALLED
+[2026-08-03T07:41:53.476Z] Request body: {"email":"demouser@gmail.com","password":"Welcome@123"}
+[2026-08-03T07:41:53.480Z] Login attempt with email: demouser@gmail.com
+[2026-08-03T07:41:53.487Z] 📱 Querying database for user: demouser@gmail.com
+[2026-08-03T07:41:53.556Z] User found: Yes
+[2026-08-03T07:41:53.557Z] User details: {"id":"6a6daa05aecf321fa1033127","fullName":"priya","email":"demouser@gmail.com","storedPassword":"Welcome@123","providedPassword":"Welcome@123","passwordMatch":true,"roleId":{"_id":"6a6da684e1ce0fb055c783fb","role":"sale associate","__v":0,"createdAt":"2026-08-01T07:55:48.682Z","updatedAt":"2026-08-01T07:55:48.682Z"}}
+[2026-08-03T07:41:53.562Z] ✅ Password matched, generating token
+[2026-08-03T07:41:53.566Z] ✅ Token generated: eyJhbGciOiJIUzI1NiIs...
+[2026-08-03T07:42:24.928Z] 🔐 LOGIN ENDPOINT CALLED
+[2026-08-03T07:42:24.930Z] Request body: {"email":"user10@gmail.com","password":"Welcome@123"}
+[2026-08-03T07:42:24.938Z] Login attempt with email: user10@gmail.com
+[2026-08-03T07:42:24.941Z] 📱 Querying database for user: user10@gmail.com
+[2026-08-03T07:42:25.008Z] User found: Yes
+[2026-08-03T07:42:25.009Z] User details: {"id":"6a6daa05aecf321fa1033126","fullName":"rahul","email":"user10@gmail.com","storedPassword":"Welcome@123","providedPassword":"Welcome@123","passwordMatch":true,"roleId":{"_id":"6a6da684e1ce0fb055c783fb","role":"sale associate","__v":0,"createdAt":"2026-08-01T07:55:48.682Z","updatedAt":"2026-08-01T07:55:48.682Z"}}
+[2026-08-03T07:42:25.047Z] ✅ Password matched, generating token
+[2026-08-03T07:42:25.052Z] ✅ Token generated: eyJhbGciOiJIUzI1NiIs...
+[2026-08-03T08:01:26.836Z] 🔐 LOGIN ENDPOINT CALLED
+[2026-08-03T08:01:26.837Z] Request body: {"email":"shettysanthosh31@gmail.com","password":"Welcome@123"}
+[2026-08-03T08:01:26.840Z] Login attempt with email: shettysanthosh31@gmail.com
+[2026-08-03T08:01:26.849Z] 📱 Querying database for user: shettysanthosh31@gmail.com
+[2026-08-03T08:01:26.919Z] User found: Yes
+[2026-08-03T08:01:26.921Z] User details: {"id":"6a6daa05aecf321fa1033125","fullName":"santhosh","email":"shettysanthosh31@gmail.com","storedPassword":"Welcome@123","providedPassword":"Welcome@123","passwordMatch":true,"roleId":{"_id":"6a6da684e1ce0fb055c783fa","role":"sale manager","__v":0,"createdAt":"2026-08-01T07:55:48.531Z","updatedAt":"2026-08-01T07:55:48.531Z"}}
+[2026-08-03T08:01:26.925Z] ✅ Password matched, generating token
+[2026-08-03T08:01:26.928Z] ✅ Token generated: eyJhbGciOiJIUzI1NiIs...
+[2026-08-03T08:30:29.870Z] 🔐 LOGIN ENDPOINT CALLED
+[2026-08-03T08:30:29.871Z] Request body: {"email":"shettysanthosh31@gmail.com","password":"Welcome@123"}
+[2026-08-03T08:30:29.872Z] Login attempt with email: shettysanthosh31@gmail.com
+[2026-08-03T08:30:29.874Z] 📱 Querying database for user: shettysanthosh31@gmail.com
+[2026-08-03T08:30:29.935Z] User found: Yes
+[2026-08-03T08:30:29.936Z] User details: {"id":"6a6daa05aecf321fa1033125","fullName":"santhosh","email":"shettysanthosh31@gmail.com","storedPassword":"Welcome@123","providedPassword":"Welcome@123","passwordMatch":true,"roleId":{"_id":"6a6da684e1ce0fb055c783fa","role":"sale manager","__v":0,"createdAt":"2026-08-01T07:55:48.531Z","updatedAt":"2026-08-01T07:55:48.531Z"}}
+[2026-08-03T08:30:29.938Z] ✅ Password matched, generating token
+[2026-08-03T08:30:29.948Z] ✅ Token generated: eyJhbGciOiJIUzI1NiIs...
+[2026-08-03T08:32:02.029Z] 🔐 LOGIN ENDPOINT CALLED
+[2026-08-03T08:32:02.030Z] Request body: {"email":"shettysanthosh31@gmail.com","password":"Welcome@123"}
+[2026-08-03T08:32:02.034Z] Login attempt with email: shettysanthosh31@gmail.com
+[2026-08-03T08:32:02.036Z] 📱 Querying database for user: shettysanthosh31@gmail.com
+[2026-08-03T08:32:02.108Z] User found: Yes
+[2026-08-03T08:32:02.109Z] User details: {"id":"6a6daa05aecf321fa1033125","fullName":"santhosh","email":"shettysanthosh31@gmail.com","storedPassword":"Welcome@123","providedPassword":"Welcome@123","passwordMatch":true,"roleId":{"_id":"6a6da684e1ce0fb055c783fa","role":"sale manager","__v":0,"createdAt":"2026-08-01T07:55:48.531Z","updatedAt":"2026-08-01T07:55:48.531Z"}}
+[2026-08-03T08:32:02.112Z] ✅ Password matched, generating token
+[2026-08-03T08:32:02.116Z] ✅ Token generated: eyJhbGciOiJIUzI1NiIs...
+[2026-08-03T08:40:08.301Z] 🔐 LOGIN ENDPOINT CALLED
+[2026-08-03T08:40:08.302Z] Request body: {"email":"shettysanthosh31@gmail.com","password":"Welcome@123"}
+[2026-08-03T08:40:08.304Z] Login attempt with email: shettysanthosh31@gmail.com
+[2026-08-03T08:40:08.306Z] 📱 Querying database for user: shettysanthosh31@gmail.com
+[2026-08-03T08:40:08.371Z] User found: Yes
+[2026-08-03T08:40:08.372Z] User details: {"id":"6a6daa05aecf321fa1033125","fullName":"santhosh","email":"shettysanthosh31@gmail.com","storedPassword":"Welcome@123","providedPassword":"Welcome@123","passwordMatch":true,"roleId":{"_id":"6a6da684e1ce0fb055c783fa","role":"sale manager","__v":0,"createdAt":"2026-08-01T07:55:48.531Z","updatedAt":"2026-08-01T07:55:48.531Z"}}
+[2026-08-03T08:40:08.376Z] ✅ Password matched, generating token
+[2026-08-03T08:40:08.382Z] ✅ Token generated: eyJhbGciOiJIUzI1NiIs...
+[2026-08-03T11:18:18.280Z] 🔐 LOGIN ENDPOINT CALLED
+[2026-08-03T11:18:18.387Z] Request body: {"email":"shettysanthosh31@gmail.com","password":"Welcome@123"}
+[2026-08-03T11:18:18.389Z] Login attempt with email: shettysanthosh31@gmail.com
+[2026-08-03T11:18:18.391Z] 📱 Querying database for user: shettysanthosh31@gmail.com
+[2026-08-03T11:18:18.543Z] User found: Yes
+[2026-08-03T11:18:18.544Z] User details: {"id":"6a6daa05aecf321fa1033125","fullName":"santhosh","email":"shettysanthosh31@gmail.com","storedPassword":"Welcome@123","providedPassword":"Welcome@123","passwordMatch":true,"roleId":{"_id":"6a6da684e1ce0fb055c783fa","role":"sale manager","__v":0,"createdAt":"2026-08-01T07:55:48.531Z","updatedAt":"2026-08-01T07:55:48.531Z"}}
+[2026-08-03T11:18:18.549Z] ✅ Password matched, generating token
+[2026-08-03T11:18:18.563Z] ✅ Token generated: eyJhbGciOiJIUzI1NiIs...
+[2026-08-03T11:32:30.149Z] 🔐 LOGIN ENDPOINT CALLED
+[2026-08-03T11:32:30.150Z] Request body: {"email":"shettysanthosh31@gmail.com","password":"Welcome@123"}
+[2026-08-03T11:32:30.156Z] Login attempt with email: shettysanthosh31@gmail.com
+[2026-08-03T11:32:30.158Z] 📱 Querying database for user: shettysanthosh31@gmail.com
+[2026-08-03T11:32:30.227Z] User found: Yes
+[2026-08-03T11:32:30.232Z] User details: {"id":"6a6daa05aecf321fa1033125","fullName":"santhosh","email":"shettysanthosh31@gmail.com","storedPassword":"Welcome@123","providedPassword":"Welcome@123","passwordMatch":true,"roleId":{"_id":"6a6da684e1ce0fb055c783fa","role":"sale manager","__v":0,"createdAt":"2026-08-01T07:55:48.531Z","updatedAt":"2026-08-01T07:55:48.531Z"}}
+[2026-08-03T11:32:30.235Z] ✅ Password matched, generating token
+[2026-08-03T11:32:30.239Z] ✅ Token generated: eyJhbGciOiJIUzI1NiIs...
+[2026-08-03T11:56:15.920Z] 🔐 LOGIN ENDPOINT CALLED
+[2026-08-03T11:56:15.921Z] Request body: {"email":"shettysanthosh31@gmail.com","password":"Welcome@123"}
+[2026-08-03T11:56:15.925Z] Login attempt with email: shettysanthosh31@gmail.com
+[2026-08-03T11:56:15.931Z] 📱 Querying database for user: shettysanthosh31@gmail.com
+[2026-08-03T11:56:16.008Z] User found: Yes
+[2026-08-03T11:56:16.010Z] User details: {"id":"6a6daa05aecf321fa1033125","fullName":"santhosh","email":"shettysanthosh31@gmail.com","storedPassword":"Welcome@123","providedPassword":"Welcome@123","passwordMatch":true,"roleId":{"_id":"6a6da684e1ce0fb055c783fa","role":"sale manager","__v":0,"createdAt":"2026-08-01T07:55:48.531Z","updatedAt":"2026-08-01T07:55:48.531Z"}}
+[2026-08-03T11:56:16.015Z] ✅ Password matched, generating token
+[2026-08-03T11:56:16.018Z] ✅ Token generated: eyJhbGciOiJIUzI1NiIs...

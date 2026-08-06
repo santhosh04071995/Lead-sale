@@ -1,0 +1,19 @@
+import mongoose from 'mongoose';
+
+const stageSchema = new mongoose.Schema(
+  {
+    name: {
+      type: String,
+      required: true,
+      unique: true,
+      trim: true,
+    },
+  },
+  {
+    timestamps: true,
+  }
+);
+
+const Stage = mongoose.model('Stage', stageSchema);
+
+export default Stage;
